@@ -23,14 +23,14 @@
     "axios": "^1.21.1",
     "dayjs": "^1.11.23",
     "echarts": "^6.1.0",
-    "element-plus": "^2.14.9",
+    "element-plus": "^2.14.10",
     "lodash-es": "^4.17.21",
     "nprogress": "^0.2.0",
     "pinia": "^2.1.7",
     "qrcode": "^1.5.4",
     "qs": "^6.17.2",
     "three": "^0.187.0",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-router": "^4.2.5"
   },
   "devDependencies": {
